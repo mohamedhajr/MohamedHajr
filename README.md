@@ -1,4 +1,3 @@
-# 🧘🏽‍♂️ Generalist by nature, specialist where it counts
 
 Building an AI-native product ecosystem to reduce friction between thought and action.
 
